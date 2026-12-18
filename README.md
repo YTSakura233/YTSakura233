@@ -4,6 +4,10 @@ I'm a master's student at the Graduate School of Applied Information Technology,
 
 京都情報大学院大学（KCGI）応用情報技術研究科の修士1年です。LLM エージェントのチームで、レビュー役の差し戻しが回答をどう変えるかを研究しています。身の回りの不便を解決する小さなツールを作るのも好きです。
 
+[![Email](https://img.shields.io/badge/Email-jionglian5566%40gmail.com-blue?logo=gmail&logoColor=white)](mailto:jionglian5566@gmail.com)
+[![Website](https://img.shields.io/badge/Website-www.hndsakura.com-green?logo=googlechrome&logoColor=white)](https://www.hndsakura.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--7944--597X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-7944-597X)
+
 ### Research
 
 **When Should a Reviewer's Rejection Bind an LLM Executor? Damage and Repair in Two Preregistered Studies on MATH and MMLU-Pro** (2026, preprint)
@@ -25,7 +29,3 @@ When a reviewer agent sends an answer back with the instruction that it must be 
 ### Tools I use
 
 Python (data analysis, bootstrap statistics) · vLLM and cloud GPUs (RunPod) · Swift / SwiftUI · JavaScript and Cloudflare Workers · Hugo
-
-### Links
-
-ORCID: [0009-0009-7944-597X](https://orcid.org/0009-0009-7944-597X)
